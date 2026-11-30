@@ -7,7 +7,7 @@ Every hour the same set of measurement points in Russia opens the main page of e
 ## Latest month
 
 <!-- summary:en:start -->
-Month 2026-11 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 620; through ProxysVPN: 157.
+Month 2026-11 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 622; through ProxysVPN: 158.
 
 | Service | With ProxysVPN | Without VPN |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Month 2026-11 (UTC): in what share of hourly checks each service opened. Checks 
 | Facebook | ✅ opened 100% | did not open 100%, no data 0% |
 | X (Twitter) | ✅ opened 100% | partly 1%, did not open 98%, no data 0% |
 | TikTok | ✅ opened 100% | opened 100%, no data 0% |
-| Discord | ✅ opened 100% | partly 5%, did not open 94%, no data 0% |
+| Discord | ✅ opened 100% | partly 5%, did not open 95%, no data 0% |
 | ChatGPT | ✅ opened 100% | did not open 1%, refused (403/451) 99%, no data 0% |
 | Gemini | ✅ opened 98% | opened 100%, no data 0% |
 | Signal | ✅ opened 98% | partly 0%, did not open 99%, no data 0% |
@@ -87,7 +87,7 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 Каждый час одни и те же точки в России открывают по HTTPS главную страницу каждого сервиса (у Signal — его сервер для приложения chat.signal.org): YouTube, Telegram, WhatsApp, Instagram, Facebook, X, TikTok, Discord, ChatGPT, Gemini, Signal, Viber, Twitch, Roblox и LinkedIn. Точки — публичная сеть [Globalping](https://globalping.io) на домашнем интернете разных городов и операторов, с 4 ноября 2026. Раньше это были в основном серверы в дата-центрах, где блокировки часто не действуют: те строки остаются в `data/hourly`, таблица ниже их не считает. Точку, с которой не открылись Яндекс или Google, мы не считаем: у неё неисправна сама связь.
 
 <!-- summary:ru:start -->
-Месяц 2026-11 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 620, через ProxysVPN: 157.
+Месяц 2026-11 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 622, через ProxysVPN: 158.
 
 | Сервис | С ProxysVPN | Без VPN |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 | Facebook | ✅ открывался 100% | не открывался 100%, нет данных 0% |
 | X (Twitter) | ✅ открывался 100% | частично 1%, не открывался 98%, нет данных 0% |
 | TikTok | ✅ открывался 100% | открывался 100%, нет данных 0% |
-| Discord | ✅ открывался 100% | частично 5%, не открывался 94%, нет данных 0% |
+| Discord | ✅ открывался 100% | частично 5%, не открывался 95%, нет данных 0% |
 | ChatGPT | ✅ открывался 100% | не открывался 1%, отказ (403/451) 99%, нет данных 0% |
 | Gemini | ✅ открывался 98% | открывался 100%, нет данных 0% |
 | Signal | ✅ открывался 98% | частично 0%, не открывался 99%, нет данных 0% |
