@@ -7,12 +7,12 @@ Every hour the same set of measurement points in Russia opens the main page of e
 ## Latest month
 
 <!-- summary:en:start -->
-Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 244; through ProxysVPN: 40.
+Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 251; through ProxysVPN: 41.
 
 | Service | With ProxysVPN | Without VPN |
 | --- | --- | --- |
 | YouTube | ✅ opened 100% | did not open 100% |
-| Telegram | ✅ opened 100% | partly 10%, did not open 90% |
+| Telegram | ✅ opened 100% | partly 12%, did not open 88% |
 | WhatsApp | ✅ opened 100% | did not open 100% |
 | Instagram | ✅ opened 100% | did not open 100% |
 | Facebook | ✅ opened 100% | partly 1%, did not open 99% |
@@ -87,12 +87,12 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 Каждый час одни и те же точки в России открывают по HTTPS главную страницу каждого сервиса (у Signal — его сервер для приложения chat.signal.org): YouTube, Telegram, WhatsApp, Instagram, Facebook, X, TikTok, Discord, ChatGPT, Gemini, Signal, Viber, Twitch, Roblox и LinkedIn. Точки — публичная сеть [Globalping](https://globalping.io) на домашнем интернете разных городов и операторов, с 4 ноября 2026. Раньше это были в основном серверы в дата-центрах, где блокировки часто не действуют: те строки остаются в `data/hourly`, таблица ниже их не считает. Точку, с которой не открылись Яндекс или Google, мы не считаем: у неё неисправна сама связь.
 
 <!-- summary:ru:start -->
-Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 244, через ProxysVPN: 40.
+Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 251, через ProxysVPN: 41.
 
 | Сервис | С ProxysVPN | Без VPN |
 | --- | --- | --- |
 | YouTube | ✅ открывался 100% | не открывался 100% |
-| Telegram | ✅ открывался 100% | частично 10%, не открывался 90% |
+| Telegram | ✅ открывался 100% | частично 12%, не открывался 88% |
 | WhatsApp | ✅ открывался 100% | не открывался 100% |
 | Instagram | ✅ открывался 100% | не открывался 100% |
 | Facebook | ✅ открывался 100% | частично 1%, не открывался 99% |
