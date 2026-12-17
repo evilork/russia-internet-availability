@@ -7,7 +7,7 @@ Every hour the same set of measurement points in Russia opens the main page of e
 ## Latest month
 
 <!-- summary:en:start -->
-Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 393; through ProxysVPN: 62.
+Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 398; through ProxysVPN: 63.
 
 | Service | With ProxysVPN | Without VPN |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks 
 | Gemini | ✅ opened 100% | opened 100% |
 | Signal | ✅ opened 100% | partly 1%, did not open 99% |
 | Viber | ✅ opened 100% | did not open 100% |
-| Twitch | ✅ opened 100% | opened 100% |
+| Twitch | ✅ opened 98% | opened 100% |
 | Roblox | ✅ opened 98% | opened 100% |
 | LinkedIn | ✅ opened 98% | partly 0%, did not open 100% |
 
@@ -87,7 +87,7 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 Каждый час одни и те же точки в России открывают по HTTPS главную страницу каждого сервиса (у Signal — его сервер для приложения chat.signal.org): YouTube, Telegram, WhatsApp, Instagram, Facebook, X, TikTok, Discord, ChatGPT, Gemini, Signal, Viber, Twitch, Roblox и LinkedIn. Точки — публичная сеть [Globalping](https://globalping.io) на домашнем интернете разных городов и операторов, с 4 ноября 2026. Раньше это были в основном серверы в дата-центрах, где блокировки часто не действуют: те строки остаются в `data/hourly`, таблица ниже их не считает. Точку, с которой не открылись Яндекс или Google, мы не считаем: у неё неисправна сама связь.
 
 <!-- summary:ru:start -->
-Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 393, через ProxysVPN: 62.
+Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 398, через ProxysVPN: 63.
 
 | Сервис | С ProxysVPN | Без VPN |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 | Gemini | ✅ открывался 100% | открывался 100% |
 | Signal | ✅ открывался 100% | частично 1%, не открывался 99% |
 | Viber | ✅ открывался 100% | не открывался 100% |
-| Twitch | ✅ открывался 100% | открывался 100% |
+| Twitch | ✅ открывался 98% | открывался 100% |
 | Roblox | ✅ открывался 98% | открывался 100% |
 | LinkedIn | ✅ открывался 98% | частично 0%, не открывался 100% |
 
