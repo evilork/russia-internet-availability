@@ -7,7 +7,7 @@ Every hour the same set of measurement points in Russia opens the main page of e
 ## Latest month
 
 <!-- summary:en:start -->
-Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 418; through ProxysVPN: 71.
+Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 422; through ProxysVPN: 72.
 
 | Service | With ProxysVPN | Without VPN |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks 
 | Discord | ✅ opened 100% | partly 26%, did not open 74% |
 | ChatGPT | ✅ opened 100% | refused (403/451) 100%, no data 0% |
 | Gemini | ✅ opened 100% | opened 100% |
-| Signal | ✅ opened 100% | partly 0%, did not open 100% |
+| Signal | ✅ opened 100% | partly 1%, did not open 99% |
 | Viber | ✅ opened 100% | did not open 100% |
 | Twitch | ✅ opened 99% | opened 100% |
 | Roblox | ✅ opened 99% | opened 100% |
@@ -87,7 +87,7 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 Каждый час одни и те же точки в России открывают по HTTPS главную страницу каждого сервиса (у Signal — его сервер для приложения chat.signal.org): YouTube, Telegram, WhatsApp, Instagram, Facebook, X, TikTok, Discord, ChatGPT, Gemini, Signal, Viber, Twitch, Roblox и LinkedIn. Точки — публичная сеть [Globalping](https://globalping.io) на домашнем интернете разных городов и операторов, с 4 ноября 2026. Раньше это были в основном серверы в дата-центрах, где блокировки часто не действуют: те строки остаются в `data/hourly`, таблица ниже их не считает. Точку, с которой не открылись Яндекс или Google, мы не считаем: у неё неисправна сама связь.
 
 <!-- summary:ru:start -->
-Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 418, через ProxysVPN: 71.
+Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 422, через ProxysVPN: 72.
 
 | Сервис | С ProxysVPN | Без VPN |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 | Discord | ✅ открывался 100% | частично 26%, не открывался 74% |
 | ChatGPT | ✅ открывался 100% | отказ (403/451) 100%, нет данных 0% |
 | Gemini | ✅ открывался 100% | открывался 100% |
-| Signal | ✅ открывался 100% | частично 0%, не открывался 100% |
+| Signal | ✅ открывался 100% | частично 1%, не открывался 99% |
 | Viber | ✅ открывался 100% | не открывался 100% |
 | Twitch | ✅ открывался 99% | открывался 100% |
 | Roblox | ✅ открывался 99% | открывался 100% |
