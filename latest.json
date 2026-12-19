@@ -3,11 +3,11 @@
   "license": "CC-BY-4.0",
   "source": "https://proxysvpn.com/rabotaet-li",
   "method": "Hourly HTTPS HEAD of each service's direct_host from the same set of Russian Globalping probes on home networks (tagged eyeball-network, networks that also run data-centre probes left out; since 2026-11-04, before that mostly data centres). Probes that fail ya.ru or www.google.com are dropped. ok = any HTTP answer except 403/451; refused = 403/451; blocked = timeout, reset or wrong certificate; dns = name not resolved. through_proxysvpn: the same check from our Moscow server through our WataFast protocol and one of our nodes abroad. The check only shows whether the site answers: in_russia marks services that do not serve Russia (closed) or serve it only in part (limited), whatever the site answers; the pages show that instead of works/partial.",
-  "checked_at": "2026-12-19T01:12:12.758Z",
+  "checked_at": "2026-12-19T06:12:06.799Z",
   "probe_network": "home",
   "points": [
     {
-      "city": "Kaliningrad",
+      "city": "Novosibirsk",
       "network": "Vimpelcom"
     },
     {
@@ -52,18 +52,18 @@
       "verdict": "blocked",
       "in_russia": null,
       "note": null,
-      "ok": 1,
+      "ok": 2,
       "refused": 0,
-      "blocked": 7,
+      "blocked": 6,
       "dns": 1,
       "counted": 9,
       "outcomes": [
-        "blocked",
-        "blocked",
         "dns",
         "blocked",
         "blocked",
         "blocked",
+        "blocked",
+        "ok",
         "blocked",
         "blocked",
         "ok"
@@ -108,9 +108,9 @@
       "dns": 1,
       "counted": 9,
       "outcomes": [
-        "blocked",
-        "blocked",
         "dns",
+        "blocked",
+        "blocked",
         "blocked",
         "ok",
         "blocked",
@@ -133,9 +133,9 @@
       "dns": 1,
       "counted": 9,
       "outcomes": [
-        "blocked",
-        "blocked",
         "dns",
+        "blocked",
+        "blocked",
         "blocked",
         "ok",
         "blocked",
@@ -158,9 +158,9 @@
       "dns": 1,
       "counted": 9,
       "outcomes": [
-        "blocked",
-        "ok",
         "dns",
+        "ok",
+        "blocked",
         "blocked",
         "ok",
         "blocked",
@@ -177,9 +177,9 @@
       "verdict": "blocked",
       "in_russia": null,
       "note": null,
-      "ok": 1,
+      "ok": 2,
       "refused": 0,
-      "blocked": 8,
+      "blocked": 7,
       "dns": 0,
       "counted": 9,
       "outcomes": [
@@ -189,7 +189,7 @@
         "blocked",
         "ok",
         "blocked",
-        "blocked",
+        "ok",
         "blocked",
         "blocked"
       ]
@@ -224,20 +224,20 @@
       "name": "Discord",
       "host": "discord.com",
       "direct_host": "discord.com",
-      "verdict": "partial",
+      "verdict": "blocked",
       "in_russia": null,
       "note": null,
-      "ok": 4,
+      "ok": 2,
       "refused": 0,
-      "blocked": 5,
+      "blocked": 7,
       "dns": 0,
       "counted": 9,
       "outcomes": [
-        "ok",
         "blocked",
         "blocked",
         "blocked",
-        "ok",
+        "blocked",
+        "blocked",
         "blocked",
         "ok",
         "blocked",
@@ -252,13 +252,13 @@
       "verdict": "refused",
       "in_russia": "closed",
       "note": "OpenAI не даёт пользоваться ChatGPT из России.",
-      "ok": 1,
-      "refused": 7,
+      "ok": 0,
+      "refused": 8,
       "blocked": 1,
       "dns": 0,
       "counted": 9,
       "outcomes": [
-        "ok",
+        "refused",
         "refused",
         "refused",
         "refused",
@@ -402,26 +402,26 @@
       "verdict": "blocked",
       "in_russia": null,
       "note": null,
-      "ok": 1,
+      "ok": 2,
       "refused": 0,
-      "blocked": 7,
+      "blocked": 6,
       "dns": 1,
       "counted": 9,
       "outcomes": [
-        "blocked",
-        "blocked",
         "dns",
+        "blocked",
+        "blocked",
         "blocked",
         "ok",
         "blocked",
-        "blocked",
+        "ok",
         "blocked",
         "blocked"
       ]
     }
   ],
   "through_proxysvpn": {
-    "checked_at": "2026-12-19T01:31:19.915Z",
+    "checked_at": "2026-12-19T05:31:46.491Z",
     "protocol": "WataFast",
     "exit": "DE",
     "outcomes": {
@@ -443,6 +443,106 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-19T06:12:06.799Z",
+      "verdicts": {
+        "youtube": "blocked",
+        "telegram": "partial",
+        "whatsapp": "blocked",
+        "instagram": "blocked",
+        "facebook": "blocked",
+        "x": "blocked",
+        "tiktok": "works",
+        "discord": "blocked",
+        "chatgpt": "refused",
+        "gemini": "works",
+        "signal": "blocked",
+        "viber": "blocked",
+        "twitch": "works",
+        "roblox": "works",
+        "linkedin": "blocked"
+      }
+    },
+    {
+      "at": "2026-12-19T05:12:12.621Z",
+      "verdicts": {
+        "youtube": "blocked",
+        "telegram": "blocked",
+        "whatsapp": "blocked",
+        "instagram": "blocked",
+        "facebook": "blocked",
+        "x": "blocked",
+        "tiktok": "works",
+        "discord": "blocked",
+        "chatgpt": "refused",
+        "gemini": "works",
+        "signal": "blocked",
+        "viber": "blocked",
+        "twitch": "works",
+        "roblox": "works",
+        "linkedin": "blocked"
+      }
+    },
+    {
+      "at": "2026-12-19T04:12:11.962Z",
+      "verdicts": {
+        "youtube": "blocked",
+        "telegram": "blocked",
+        "whatsapp": "blocked",
+        "instagram": "blocked",
+        "facebook": "blocked",
+        "x": "blocked",
+        "tiktok": "works",
+        "discord": "blocked",
+        "chatgpt": "refused",
+        "gemini": "works",
+        "signal": "partial",
+        "viber": "blocked",
+        "twitch": "works",
+        "roblox": "works",
+        "linkedin": "blocked"
+      }
+    },
+    {
+      "at": "2026-12-19T03:12:08.853Z",
+      "verdicts": {
+        "youtube": "blocked",
+        "telegram": "blocked",
+        "whatsapp": "blocked",
+        "instagram": "blocked",
+        "facebook": "blocked",
+        "x": "blocked",
+        "tiktok": "works",
+        "discord": "partial",
+        "chatgpt": "refused",
+        "gemini": "works",
+        "signal": "partial",
+        "viber": "blocked",
+        "twitch": "works",
+        "roblox": "works",
+        "linkedin": "blocked"
+      }
+    },
+    {
+      "at": "2026-12-19T02:12:08.861Z",
+      "verdicts": {
+        "youtube": "blocked",
+        "telegram": "blocked",
+        "whatsapp": "blocked",
+        "instagram": "blocked",
+        "facebook": "blocked",
+        "x": "blocked",
+        "tiktok": "works",
+        "discord": "blocked",
+        "chatgpt": "refused",
+        "gemini": "works",
+        "signal": "blocked",
+        "viber": "blocked",
+        "twitch": "works",
+        "roblox": "works",
+        "linkedin": "blocked"
+      }
+    },
     {
       "at": "2026-12-19T01:12:12.758Z",
       "verdicts": {
@@ -805,106 +905,6 @@
     },
     {
       "at": "2026-12-18T07:12:07.468Z",
-      "verdicts": {
-        "youtube": "blocked",
-        "telegram": "blocked",
-        "whatsapp": "blocked",
-        "instagram": "blocked",
-        "facebook": "blocked",
-        "x": "blocked",
-        "tiktok": "works",
-        "discord": "blocked",
-        "chatgpt": "refused",
-        "gemini": "works",
-        "signal": "blocked",
-        "viber": "blocked",
-        "twitch": "works",
-        "roblox": "works",
-        "linkedin": "blocked"
-      }
-    },
-    {
-      "at": "2026-12-18T06:12:05.874Z",
-      "verdicts": {
-        "youtube": "blocked",
-        "telegram": "blocked",
-        "whatsapp": "blocked",
-        "instagram": "blocked",
-        "facebook": "blocked",
-        "x": "blocked",
-        "tiktok": "works",
-        "discord": "blocked",
-        "chatgpt": "refused",
-        "gemini": "works",
-        "signal": "blocked",
-        "viber": "blocked",
-        "twitch": "works",
-        "roblox": "works",
-        "linkedin": "blocked"
-      }
-    },
-    {
-      "at": "2026-12-18T05:12:05.918Z",
-      "verdicts": {
-        "youtube": "blocked",
-        "telegram": "blocked",
-        "whatsapp": "blocked",
-        "instagram": "blocked",
-        "facebook": "blocked",
-        "x": "blocked",
-        "tiktok": "works",
-        "discord": "blocked",
-        "chatgpt": "refused",
-        "gemini": "works",
-        "signal": "blocked",
-        "viber": "blocked",
-        "twitch": "works",
-        "roblox": "works",
-        "linkedin": "blocked"
-      }
-    },
-    {
-      "at": "2026-12-18T04:12:07.114Z",
-      "verdicts": {
-        "youtube": "blocked",
-        "telegram": "partial",
-        "whatsapp": "blocked",
-        "instagram": "blocked",
-        "facebook": "blocked",
-        "x": "blocked",
-        "tiktok": "works",
-        "discord": "partial",
-        "chatgpt": "refused",
-        "gemini": "works",
-        "signal": "blocked",
-        "viber": "blocked",
-        "twitch": "works",
-        "roblox": "works",
-        "linkedin": "blocked"
-      }
-    },
-    {
-      "at": "2026-12-18T03:12:07.577Z",
-      "verdicts": {
-        "youtube": "blocked",
-        "telegram": "blocked",
-        "whatsapp": "blocked",
-        "instagram": "blocked",
-        "facebook": "blocked",
-        "x": "blocked",
-        "tiktok": "works",
-        "discord": "blocked",
-        "chatgpt": "refused",
-        "gemini": "works",
-        "signal": "blocked",
-        "viber": "blocked",
-        "twitch": "works",
-        "roblox": "works",
-        "linkedin": "blocked"
-      }
-    },
-    {
-      "at": "2026-12-18T02:12:06.161Z",
       "verdicts": {
         "youtube": "blocked",
         "telegram": "blocked",
