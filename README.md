@@ -7,14 +7,14 @@ Every hour the same set of measurement points in Russia opens the main page of e
 ## Latest month
 
 <!-- summary:en:start -->
-Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 616; through ProxysVPN: 134.
+Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 620; through ProxysVPN: 135.
 
 | Service | With ProxysVPN | Without VPN |
 | --- | --- | --- |
 | YouTube | ✅ opened 100% | partly 2%, did not open 98% |
 | Telegram | ✅ opened 100% | partly 22%, did not open 78% |
-| WhatsApp | ✅ opened 100% | partly 0%, did not open 100% |
-| Instagram | ✅ opened 100% | partly 0%, did not open 100% |
+| WhatsApp | ✅ opened 99% | partly 0%, did not open 100% |
+| Instagram | ✅ opened 99% | partly 0%, did not open 100% |
 | Facebook | ✅ opened 100% | partly 1%, did not open 99% |
 | X (Twitter) | ✅ opened 100% | partly 1%, did not open 99% |
 | TikTok | ✅ opened 99% | opened 100% |
@@ -87,14 +87,14 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 Каждый час одни и те же точки в России открывают по HTTPS главную страницу каждого сервиса (у Signal — его сервер для приложения chat.signal.org): YouTube, Telegram, WhatsApp, Instagram, Facebook, X, TikTok, Discord, ChatGPT, Gemini, Signal, Viber, Twitch, Roblox и LinkedIn. Точки — публичная сеть [Globalping](https://globalping.io) на домашнем интернете разных городов и операторов, с 4 ноября 2026. Раньше это были в основном серверы в дата-центрах, где блокировки часто не действуют: те строки остаются в `data/hourly`, таблица ниже их не считает. Точку, с которой не открылись Яндекс или Google, мы не считаем: у неё неисправна сама связь.
 
 <!-- summary:ru:start -->
-Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 616, через ProxysVPN: 134.
+Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 620, через ProxysVPN: 135.
 
 | Сервис | С ProxysVPN | Без VPN |
 | --- | --- | --- |
 | YouTube | ✅ открывался 100% | частично 2%, не открывался 98% |
 | Telegram | ✅ открывался 100% | частично 22%, не открывался 78% |
-| WhatsApp | ✅ открывался 100% | частично 0%, не открывался 100% |
-| Instagram | ✅ открывался 100% | частично 0%, не открывался 100% |
+| WhatsApp | ✅ открывался 99% | частично 0%, не открывался 100% |
+| Instagram | ✅ открывался 99% | частично 0%, не открывался 100% |
 | Facebook | ✅ открывался 100% | частично 1%, не открывался 99% |
 | X (Twitter) | ✅ открывался 100% | частично 1%, не открывался 99% |
 | TikTok | ✅ открывался 99% | открывался 100% |
