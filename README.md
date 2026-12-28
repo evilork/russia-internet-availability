@@ -7,11 +7,11 @@ Every hour the same set of measurement points in Russia opens the main page of e
 ## Latest month
 
 <!-- summary:en:start -->
-Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 661; through ProxysVPN: 145.
+Month 2026-12 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 671; through ProxysVPN: 146.
 
 | Service | With ProxysVPN | Without VPN |
 | --- | --- | --- |
-| YouTube | ✅ opened 100% | partly 2%, did not open 98% |
+| YouTube | ✅ opened 100% | partly 1%, did not open 99% |
 | Telegram | ✅ opened 100% | partly 22%, did not open 78% |
 | WhatsApp | ✅ opened 99% | partly 0%, did not open 100% |
 | Instagram | ✅ opened 99% | partly 0%, did not open 100% |
@@ -87,11 +87,11 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 Каждый час одни и те же точки в России открывают по HTTPS главную страницу каждого сервиса (у Signal — его сервер для приложения chat.signal.org): YouTube, Telegram, WhatsApp, Instagram, Facebook, X, TikTok, Discord, ChatGPT, Gemini, Signal, Viber, Twitch, Roblox и LinkedIn. Точки — публичная сеть [Globalping](https://globalping.io) на домашнем интернете разных городов и операторов, с 4 ноября 2026. Раньше это были в основном серверы в дата-центрах, где блокировки часто не действуют: те строки остаются в `data/hourly`, таблица ниже их не считает. Точку, с которой не открылись Яндекс или Google, мы не считаем: у неё неисправна сама связь.
 
 <!-- summary:ru:start -->
-Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 661, через ProxysVPN: 145.
+Месяц 2026-12 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 671, через ProxysVPN: 146.
 
 | Сервис | С ProxysVPN | Без VPN |
 | --- | --- | --- |
-| YouTube | ✅ открывался 100% | частично 2%, не открывался 98% |
+| YouTube | ✅ открывался 100% | частично 1%, не открывался 99% |
 | Telegram | ✅ открывался 100% | частично 22%, не открывался 78% |
 | WhatsApp | ✅ открывался 99% | частично 0%, не открывался 100% |
 | Instagram | ✅ открывался 99% | частично 0%, не открывался 100% |
