@@ -421,7 +421,7 @@
     }
   ],
   "through_proxysvpn": {
-    "checked_at": "2026-12-31T14:31:51.453Z",
+    "checked_at": "2026-12-31T15:31:09.783Z",
     "protocol": "WataFast",
     "exit": "DE",
     "outcomes": {
