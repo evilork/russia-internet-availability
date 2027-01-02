@@ -7,15 +7,15 @@ Every hour the same set of measurement points in Russia opens the main page of e
 ## Latest month
 
 <!-- summary:en:start -->
-Month 2027-01 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 39; through ProxysVPN: 11.
+Month 2027-01 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 40; through ProxysVPN: 11.
 
 | Service | With ProxysVPN | Without VPN |
 | --- | --- | --- |
 | YouTube | ✅ opened 100% | did not open 100% |
-| Telegram | ✅ opened 100% | partly 26%, did not open 74% |
+| Telegram | ✅ opened 100% | partly 25%, did not open 75% |
 | WhatsApp | ✅ opened 100% | did not open 100% |
-| Instagram | ✅ opened 100% | partly 3%, did not open 97% |
-| Facebook | ✅ opened 91% | partly 3%, did not open 97% |
+| Instagram | ✅ opened 100% | partly 2%, did not open 98% |
+| Facebook | ✅ opened 91% | partly 2%, did not open 98% |
 | X (Twitter) | ✅ opened 100% | did not open 100% |
 | TikTok | ✅ opened 100% | opened 100% |
 | Discord | ✅ opened 100% | did not open 100% |
@@ -25,7 +25,7 @@ Month 2027-01 (UTC): in what share of hourly checks each service opened. Checks 
 | Viber | ✅ opened 100% | did not open 100% |
 | Twitch | ✅ opened 91% | opened 100% |
 | Roblox | ✅ opened 100% | opened 100% |
-| LinkedIn | ✅ opened 100% | partly 3%, did not open 97% |
+| LinkedIn | ✅ opened 100% | partly 2%, did not open 98% |
 
 «With ProxysVPN»: our own check from our server in Moscow through ProxysVPN. «Without VPN»: public Globalping points on Russian home networks; this table counts only checks since 4 November 2026, 01:00 UTC (earlier rows in `data/hourly` come from mostly data-centre points). Counts of every row: `data/summary.csv` and `data/summary-through-proxysvpn.csv`. Updated automatically.
 <!-- summary:en:end -->
@@ -87,15 +87,15 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 Каждый час одни и те же точки в России открывают по HTTPS главную страницу каждого сервиса (у Signal — его сервер для приложения chat.signal.org): YouTube, Telegram, WhatsApp, Instagram, Facebook, X, TikTok, Discord, ChatGPT, Gemini, Signal, Viber, Twitch, Roblox и LinkedIn. Точки — публичная сеть [Globalping](https://globalping.io) на домашнем интернете разных городов и операторов, с 4 ноября 2026. Раньше это были в основном серверы в дата-центрах, где блокировки часто не действуют: те строки остаются в `data/hourly`, таблица ниже их не считает. Точку, с которой не открылись Яндекс или Google, мы не считаем: у неё неисправна сама связь.
 
 <!-- summary:ru:start -->
-Месяц 2027-01 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 39, через ProxysVPN: 11.
+Месяц 2027-01 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 40, через ProxysVPN: 11.
 
 | Сервис | С ProxysVPN | Без VPN |
 | --- | --- | --- |
 | YouTube | ✅ открывался 100% | не открывался 100% |
-| Telegram | ✅ открывался 100% | частично 26%, не открывался 74% |
+| Telegram | ✅ открывался 100% | частично 25%, не открывался 75% |
 | WhatsApp | ✅ открывался 100% | не открывался 100% |
-| Instagram | ✅ открывался 100% | частично 3%, не открывался 97% |
-| Facebook | ✅ открывался 91% | частично 3%, не открывался 97% |
+| Instagram | ✅ открывался 100% | частично 2%, не открывался 98% |
+| Facebook | ✅ открывался 91% | частично 2%, не открывался 98% |
 | X (Twitter) | ✅ открывался 100% | не открывался 100% |
 | TikTok | ✅ открывался 100% | открывался 100% |
 | Discord | ✅ открывался 100% | не открывался 100% |
@@ -105,7 +105,7 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 | Viber | ✅ открывался 100% | не открывался 100% |
 | Twitch | ✅ открывался 91% | открывался 100% |
 | Roblox | ✅ открывался 100% | открывался 100% |
-| LinkedIn | ✅ открывался 100% | частично 3%, не открывался 97% |
+| LinkedIn | ✅ открывался 100% | частично 2%, не открывался 98% |
 
 «С ProxysVPN» — наша проверка с нашего сервера в Москве через ProxysVPN. «Без VPN» — публичные точки Globalping на домашнем интернете в России; в таблице только проверки с 4 ноября 2026, 01:00 UTC (более ранние строки в `data/hourly` — в основном с серверов в дата-центрах). Счётчики всех строк: `data/summary.csv` и `data/summary-through-proxysvpn.csv`. Обновляется автоматически.
 <!-- summary:ru:end -->

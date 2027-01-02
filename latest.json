@@ -3,7 +3,7 @@
   "license": "CC-BY-4.0",
   "source": "https://proxysvpn.com/rabotaet-li",
   "method": "Hourly HTTPS HEAD of each service's direct_host from the same set of Russian Globalping probes on home networks (tagged eyeball-network, networks that also run data-centre probes left out; since 2026-11-04, before that mostly data centres). Probes that fail ya.ru or www.google.com are dropped. ok = any HTTP answer except 403/451; refused = 403/451; blocked = timeout, reset or wrong certificate; dns = name not resolved. through_proxysvpn: the same check from our Moscow server through our WataFast protocol and one of our nodes abroad. The check only shows whether the site answers: in_russia marks services that do not serve Russia (closed) or serve it only in part (limited), whatever the site answers; the pages show that instead of works/partial.",
-  "checked_at": "2027-01-02T14:12:11.846Z",
+  "checked_at": "2027-01-02T15:12:11.222Z",
   "probe_network": "home",
   "points": [
     {
@@ -11,15 +11,15 @@
       "network": "Vimpelcom"
     },
     {
-      "city": "Moscow",
-      "network": "JOINT-STOCK COMPANY \"TELEPORT TELECOM\""
-    },
-    {
-      "city": "Ufa",
+      "city": "Novosibirsk",
       "network": "MTS"
     },
     {
-      "city": "Yoshkar-Ola",
+      "city": "Moscow",
+      "network": "WestCall"
+    },
+    {
+      "city": "Kostroma",
       "network": "Rostelecom"
     },
     {
@@ -52,21 +52,21 @@
       "verdict": "blocked",
       "in_russia": null,
       "note": null,
-      "ok": 1,
+      "ok": 0,
       "refused": 0,
-      "blocked": 5,
-      "dns": 3,
+      "blocked": 8,
+      "dns": 1,
       "counted": 9,
       "outcomes": [
         "blocked",
         "blocked",
-        "dns",
         "blocked",
         "blocked",
         "blocked",
+        "blocked",
         "dns",
-        "dns",
-        "ok"
+        "blocked",
+        "blocked"
       ]
     },
     {
@@ -77,14 +77,14 @@
       "verdict": "blocked",
       "in_russia": null,
       "note": "Проверяем веб-версию. Приложение подключается к своим серверам, этот замер его не видит.",
-      "ok": 1,
+      "ok": 0,
       "refused": 0,
-      "blocked": 7,
+      "blocked": 8,
       "dns": 1,
       "counted": 9,
       "outcomes": [
         "blocked",
-        "ok",
+        "blocked",
         "blocked",
         "blocked",
         "blocked",
@@ -104,18 +104,18 @@
       "note": "Проверяем веб-версию. Приложение подключается к своим серверам, этот замер его не видит.",
       "ok": 0,
       "refused": 0,
-      "blocked": 6,
-      "dns": 3,
+      "blocked": 8,
+      "dns": 1,
       "counted": 9,
       "outcomes": [
         "blocked",
         "blocked",
-        "dns",
         "blocked",
         "blocked",
         "blocked",
+        "blocked",
         "dns",
-        "dns",
+        "blocked",
         "blocked"
       ]
     },
@@ -129,18 +129,18 @@
       "note": null,
       "ok": 0,
       "refused": 0,
-      "blocked": 6,
-      "dns": 3,
+      "blocked": 8,
+      "dns": 1,
       "counted": 9,
       "outcomes": [
         "blocked",
         "blocked",
-        "dns",
         "blocked",
         "blocked",
         "blocked",
+        "blocked",
         "dns",
-        "dns",
+        "blocked",
         "blocked"
       ]
     },
@@ -152,20 +152,20 @@
       "verdict": "blocked",
       "in_russia": null,
       "note": null,
-      "ok": 1,
+      "ok": 0,
       "refused": 0,
-      "blocked": 5,
-      "dns": 3,
+      "blocked": 8,
+      "dns": 1,
       "counted": 9,
       "outcomes": [
         "blocked",
-        "ok",
-        "dns",
         "blocked",
         "blocked",
         "blocked",
+        "blocked",
+        "blocked",
         "dns",
-        "dns",
+        "blocked",
         "blocked"
       ]
     },
@@ -253,8 +253,8 @@
       "in_russia": "closed",
       "note": "OpenAI не даёт пользоваться ChatGPT из России.",
       "ok": 1,
-      "refused": 7,
-      "blocked": 0,
+      "refused": 6,
+      "blocked": 1,
       "dns": 1,
       "counted": 9,
       "outcomes": [
@@ -262,7 +262,7 @@
         "refused",
         "refused",
         "refused",
-        "refused",
+        "blocked",
         "refused",
         "refused",
         "refused",
@@ -402,20 +402,20 @@
       "verdict": "blocked",
       "in_russia": null,
       "note": null,
-      "ok": 1,
+      "ok": 0,
       "refused": 0,
-      "blocked": 5,
-      "dns": 3,
+      "blocked": 8,
+      "dns": 1,
       "counted": 9,
       "outcomes": [
         "blocked",
-        "ok",
-        "dns",
         "blocked",
         "blocked",
         "blocked",
+        "blocked",
+        "blocked",
         "dns",
-        "dns",
+        "blocked",
         "blocked"
       ]
     }
@@ -443,6 +443,26 @@
     }
   },
   "history": [
+    {
+      "at": "2027-01-02T15:12:11.222Z",
+      "verdicts": {
+        "youtube": "blocked",
+        "telegram": "blocked",
+        "whatsapp": "blocked",
+        "instagram": "blocked",
+        "facebook": "blocked",
+        "x": "blocked",
+        "tiktok": "works",
+        "discord": "blocked",
+        "chatgpt": "refused",
+        "gemini": "works",
+        "signal": "blocked",
+        "viber": "blocked",
+        "twitch": "works",
+        "roblox": "works",
+        "linkedin": "blocked"
+      }
+    },
     {
       "at": "2027-01-02T14:12:11.846Z",
       "verdicts": {
@@ -888,26 +908,6 @@
       "verdicts": {
         "youtube": "blocked",
         "telegram": "blocked",
-        "whatsapp": "blocked",
-        "instagram": "blocked",
-        "facebook": "blocked",
-        "x": "blocked",
-        "tiktok": "works",
-        "discord": "blocked",
-        "chatgpt": "refused",
-        "gemini": "works",
-        "signal": "blocked",
-        "viber": "blocked",
-        "twitch": "works",
-        "roblox": "works",
-        "linkedin": "blocked"
-      }
-    },
-    {
-      "at": "2027-01-01T15:12:11.886Z",
-      "verdicts": {
-        "youtube": "blocked",
-        "telegram": "partial",
         "whatsapp": "blocked",
         "instagram": "blocked",
         "facebook": "blocked",
