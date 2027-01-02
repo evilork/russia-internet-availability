@@ -7,23 +7,23 @@ Every hour the same set of measurement points in Russia opens the main page of e
 ## Latest month
 
 <!-- summary:en:start -->
-Month 2027-01 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 25; through ProxysVPN: 7.
+Month 2027-01 (UTC): in what share of hourly checks each service opened. Checks without a VPN: 26; through ProxysVPN: 8.
 
 | Service | With ProxysVPN | Without VPN |
 | --- | --- | --- |
 | YouTube | ✅ opened 100% | did not open 100% |
-| Telegram | ✅ opened 100% | partly 28%, did not open 72% |
+| Telegram | ✅ opened 100% | partly 27%, did not open 73% |
 | WhatsApp | ✅ opened 100% | did not open 100% |
 | Instagram | ✅ opened 100% | partly 4%, did not open 96% |
-| Facebook | opened 86% | partly 4%, did not open 96% |
+| Facebook | opened 88% | partly 4%, did not open 96% |
 | X (Twitter) | ✅ opened 100% | did not open 100% |
 | TikTok | ✅ opened 100% | opened 100% |
 | Discord | ✅ opened 100% | did not open 100% |
-| ChatGPT | opened 86% | refused (403/451) 100% |
+| ChatGPT | opened 88% | refused (403/451) 100% |
 | Gemini | ✅ opened 100% | opened 100% |
 | Signal | ✅ opened 100% | did not open 100% |
 | Viber | ✅ opened 100% | did not open 100% |
-| Twitch | opened 86% | opened 100% |
+| Twitch | opened 88% | opened 100% |
 | Roblox | ✅ opened 100% | opened 100% |
 | LinkedIn | ✅ opened 100% | partly 4%, did not open 96% |
 
@@ -87,23 +87,23 @@ Questions: [proxysvpn.com/en/support](https://proxysvpn.com/en/support).
 Каждый час одни и те же точки в России открывают по HTTPS главную страницу каждого сервиса (у Signal — его сервер для приложения chat.signal.org): YouTube, Telegram, WhatsApp, Instagram, Facebook, X, TikTok, Discord, ChatGPT, Gemini, Signal, Viber, Twitch, Roblox и LinkedIn. Точки — публичная сеть [Globalping](https://globalping.io) на домашнем интернете разных городов и операторов, с 4 ноября 2026. Раньше это были в основном серверы в дата-центрах, где блокировки часто не действуют: те строки остаются в `data/hourly`, таблица ниже их не считает. Точку, с которой не открылись Яндекс или Google, мы не считаем: у неё неисправна сама связь.
 
 <!-- summary:ru:start -->
-Месяц 2027-01 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 25, через ProxysVPN: 7.
+Месяц 2027-01 (UTC): в какой доле ежечасных проверок сервис открывался. Проверок без VPN: 26, через ProxysVPN: 8.
 
 | Сервис | С ProxysVPN | Без VPN |
 | --- | --- | --- |
 | YouTube | ✅ открывался 100% | не открывался 100% |
-| Telegram | ✅ открывался 100% | частично 28%, не открывался 72% |
+| Telegram | ✅ открывался 100% | частично 27%, не открывался 73% |
 | WhatsApp | ✅ открывался 100% | не открывался 100% |
 | Instagram | ✅ открывался 100% | частично 4%, не открывался 96% |
-| Facebook | открывался 86% | частично 4%, не открывался 96% |
+| Facebook | открывался 88% | частично 4%, не открывался 96% |
 | X (Twitter) | ✅ открывался 100% | не открывался 100% |
 | TikTok | ✅ открывался 100% | открывался 100% |
 | Discord | ✅ открывался 100% | не открывался 100% |
-| ChatGPT | открывался 86% | отказ (403/451) 100% |
+| ChatGPT | открывался 88% | отказ (403/451) 100% |
 | Gemini | ✅ открывался 100% | открывался 100% |
 | Signal | ✅ открывался 100% | не открывался 100% |
 | Viber | ✅ открывался 100% | не открывался 100% |
-| Twitch | открывался 86% | открывался 100% |
+| Twitch | открывался 88% | открывался 100% |
 | Roblox | ✅ открывался 100% | открывался 100% |
 | LinkedIn | ✅ открывался 100% | частично 4%, не открывался 96% |
 
